@@ -1,0 +1,44 @@
+body {
+  display: flex;
+  margin: 0;
+  height: 100vh;
+  width: auto;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(170, 170, 170);
+}
+
+.calculator {
+  border: solid 2px;
+}
+
+.display {
+  display: block;
+  width: calc(4 * 80px);
+  background-color: gray;
+  font-size: 30px;
+  text-align: right;
+  overflow-wrap: break-word;
+  word-break: break-all;
+}
+
+.display div:first-of-type {
+  color: rgb(65, 65, 65);
+}
+
+.keyboard {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  grid-template-rows: repeat(5, 80px);
+  text-align: center;
+}
+
+button {
+  background-color: lightgray;
+  font-size: 20px;
+}
+
+.equals {
+  height: auto;
+  width: 160px;
+}
